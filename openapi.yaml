@@ -16,6 +16,19 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/HelloResponse'
+  /connected:
+    get:
+      summary: Check connection
+      responses:
+        '200':
+          description: A successful connection response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
 components:
   schemas:
     HelloResponse:
